@@ -1,0 +1,17 @@
+RUMO AO MILHÃO — JOGO PWA
+
+O pacote está pronto para publicação como site instalável.
+
+PUBLICAR DE GRAÇA:
+1. Abra https://app.netlify.com/drop
+2. Envie a pasta "rumo-ao-milhao-pwa" (ou extraia o ZIP e envie a pasta).
+3. Aguarde o Netlify gerar um endereço HTTPS.
+4. Abra esse endereço no celular.
+
+INSTALAR NO ANDROID:
+1. Abra o endereço no Chrome.
+2. Toque no menu ⋮.
+3. Escolha "Instalar app" ou "Adicionar à tela inicial".
+
+O jogo salva o progresso automaticamente no navegador/aparelho.
+Para atualizar depois, altere os arquivos e aumente o valor VERSION em sw.js.
